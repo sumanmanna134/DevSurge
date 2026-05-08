@@ -1,0 +1,13 @@
+**/.gitignore
+**/.vscode/**
+**/src/**
+**/webview-ui/src/**
+**/webview-ui/node_modules/**
+**/*.ts
+!**/*.d.ts
+**/*.map
+**/tsconfig.json
+**/.eslintrc*
+**/jest.config*
+**/node_modules/**
+!node_modules/undici/**
